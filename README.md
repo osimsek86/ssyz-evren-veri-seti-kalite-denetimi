@@ -1,4 +1,4 @@
-# EVREN CV Dataset Quality Auditor (`evren-veri-seti-kalite-denetimi`)
+# EVREN CV Dataset Quality Auditor (`baykus-veri-denetimi`)
 
 Production data-engineering toolkit used to audit, sanitize, and maintain **390 Grade-A open Turkish Computer Vision datasets (2.524.337 images · 26.507.682 annotations)** and **250 PRODUCTION multi-architecture (YOLO, DETR) models** on [EVREN (`evren.ssyz.org.tr`)](https://evren.ssyz.org.tr/users/u19979974710e).
 
